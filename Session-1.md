@@ -9,3 +9,11 @@
 * Dyck Paths
 * Catalan Numbers
 * Class Test 01
+
+### Home Work Problems
+* [Weird Algorithm](https://cses.fi/problemset/task/1068) 
+    * [My Solution](https://github.com/Tarun-S-B/APS/blob/main/weird_algo.cpp)
+* [Missing Number](https://cses.fi/problemset/task/1083) 
+    * [My Solution](https://github.com/Tarun-S-B/APS/blob/main/missing_num.cpp)
+* [Repetitions](https://cses.fi/problemset/task/1069) 
+    * [My Solution](https://github.com/Tarun-S-B/APS/blob/main/repetition.cpp)
